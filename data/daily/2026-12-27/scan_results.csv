@@ -1,16 +1,16 @@
 mint,symbol,zone,score,reasons,parts,ai_flag,hype_score,hype_note,hype_paid,ai_note,ai_engine,price_usd,liquidity_usd,fdv,age_min,chg_h1
-DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263,Bonk,PASSIVE,27.3,,"{""momentum"": 0.0, ""volume_sustain"": 0.9, ""buy_sell_ratio"": 6.0, ""liq_vs_fdv"": 0.9, ""age_sweetspot"": 4.5, ""supply_known"": 15}",ok,0.0,tidak ada sinyal sosial,False,Metrik pasar dalam batas wajar untuk meme coin.,mock,1.944e-06,212904.93,172771539.0,2106999.8,-0.39
-8Pc2EEjsnEqkTHdeSUqsdAABabLn75N2K6rzPUgNik8f,GOAT,SKIP,0.0,popular lemah (liq < $50k atau vol24 < $10k),{},,,,,,,,,,,
-CEoAH7iJjRnZk7Jva4FSQ2LoFBbryXNpjdy8DFo9pump,GOAT,SKIP,0.0,popular lemah (liq < $50k atau vol24 < $10k),{},,,,,,,,,,,
+6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN,TRUMP,PASSIVE,28.2,,"{""momentum"": 0.3, ""volume_sustain"": 5.5, ""buy_sell_ratio"": 0.0, ""liq_vs_fdv"": 2.9, ""age_sweetspot"": 4.5, ""supply_known"": 15}",ok,0.0,tidak ada sinyal sosial,False,Metrik pasar dalam batas wajar untuk meme coin.,mock,0.7328,2821300.82,732826343.0,1020371.8,-1.88
+DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263,Bonk,WATCH,36.1,,"{""momentum"": 0.0, ""volume_sustain"": 0.7, ""buy_sell_ratio"": 15, ""liq_vs_fdv"": 0.9, ""age_sweetspot"": 4.5, ""supply_known"": 15}",ok,0.0,tidak ada sinyal sosial,False,Metrik pasar dalam batas wajar untuk meme coin.,mock,1.897e-06,205496.06,168659904.0,2107222.5,-1.55
 tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump,GOAT,SKIP,0.0,popular lemah (liq < $50k atau vol24 < $10k),{},,,,,,,,,,,
-6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN,TRUMP,PASSIVE,28.5,,"{""momentum"": 0.0, ""volume_sustain"": 0.2, ""buy_sell_ratio"": 0.0, ""liq_vs_fdv"": 2.9, ""age_sweetspot"": 4.5, ""supply_known"": 15}",ok,55.0,coingecko_trending,False,Metrik pasar dalam batas wajar untuk meme coin.,mock,0.7513,2875871.83,751368425.0,1020149.1,-0.31
-9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump,Fartcoin ,WATCH,37.9,,"{""momentum"": 0.0, ""volume_sustain"": 3.4, ""buy_sell_ratio"": 0.0, ""liq_vs_fdv"": 15.0, ""age_sweetspot"": 4.5, ""supply_known"": 15}",ok,0.0,tidak ada sinyal sosial,False,Metrik pasar dalam batas wajar untuk meme coin.,mock,0.06831,4013192.6,68309719.0,1152810.4,0.96
-CzLSujWBLFsSjncfkh59rUFqvafWcY5tzedWJSuypump,GOAT,PASSIVE,34.9,,"{""momentum"": 0.0, ""volume_sustain"": 0.4, ""buy_sell_ratio"": 0.0, ""liq_vs_fdv"": 15.0, ""age_sweetspot"": 4.5, ""supply_known"": 15}",ok,0.0,tidak ada sinyal sosial,False,Metrik pasar dalam batas wajar untuk meme coin.,mock,0.01012,952946.7,10125275.0,1163421.1,0.41
-8oLGZoUEU8cUAoUe3Y2cDzSjqaGzPNzHPP2Rpp1wpump,GOAT,SKIP,0.0,popular lemah (liq < $50k atau vol24 < $10k),{},,,,,,,,,,,
-HcS5jSJdz4tTkbVCyUsNrxoeYKYwyFfKDwpqgh4Apump,Pnut,SKIP,0.0,popular lemah (liq < $50k atau vol24 < $10k),{},,,,,,,,,,,
+CzLSujWBLFsSjncfkh59rUFqvafWcY5tzedWJSuypump,GOAT,WATCH,35.4,,"{""momentum"": 0.0, ""volume_sustain"": 0.9, ""buy_sell_ratio"": 0.0, ""liq_vs_fdv"": 15.0, ""age_sweetspot"": 4.5, ""supply_known"": 15}",ok,0.0,tidak ada sinyal sosial,False,Metrik pasar dalam batas wajar untuk meme coin.,mock,0.009872,929300.96,9872018.0,1163643.8,-1.32
+CEoAH7iJjRnZk7Jva4FSQ2LoFBbryXNpjdy8DFo9pump,GOAT,SKIP,0.0,popular lemah (liq < $50k atau vol24 < $10k),{},,,,,,,,,,,
+9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump,Fartcoin ,WATCH,40.9,,"{""momentum"": 0.0, ""volume_sustain"": 6.4, ""buy_sell_ratio"": 0.0, ""liq_vs_fdv"": 15.0, ""age_sweetspot"": 4.5, ""supply_known"": 15}",ok,0.0,tidak ada sinyal sosial,False,Metrik pasar dalam batas wajar untuk meme coin.,mock,0.06598,3906268.6,65987671.0,1153033.1,-0.96
+3re8h3AQvbFBR59Myvj3TjDrdULBreBLcDaYhExHpump,Goat,SKIP,0.0,popular lemah (liq < $50k atau vol24 < $10k),{},,,,,,,,,,,
 9bgy4dVrPqa7HozGvBRV5Qy1ccbDdYHHMyzKrJjqpump,Pnut,SKIP,0.0,popular lemah (liq < $50k atau vol24 < $10k),{},,,,,,,,,,,
-EuiBd9GtCL6ur2XxmAf9SxjRuvRnHJh6qrKWt8LeHNaB,GOAT,SKIP,0.0,popular lemah (liq < $50k atau vol24 < $10k),{},,,,,,,,,,,
-BWip4Njr6qGFQ9E3ZiZHU1up6XqWZDCewpSpxHBLKSj9,GOAT,SKIP,0.0,popular lemah (liq < $50k atau vol24 < $10k),{},,,,,,,,,,,
-7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr,POPCAT,PASSIVE,34.7,,"{""momentum"": 0.0, ""volume_sustain"": 0.2, ""buy_sell_ratio"": 0.0, ""liq_vs_fdv"": 15.0, ""age_sweetspot"": 4.5, ""supply_known"": 15}",ok,0.0,tidak ada sinyal sosial,False,Metrik pasar dalam batas wajar untuk meme coin.,mock,0.02311,1959390.19,22647638.0,1599757.1,-0.72
-586az2T8M9aQsU6CkPgh52Bg2PedyVLb2e9FJnzgpump,POPCAT,SKIP,0.0,popular lemah (liq < $50k atau vol24 < $10k),{},,,,,,,,,,,
+7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr,POPCAT,WATCH,35.4,,"{""momentum"": 0.0, ""volume_sustain"": 0.9, ""buy_sell_ratio"": 0.0, ""liq_vs_fdv"": 15.0, ""age_sweetspot"": 4.5, ""supply_known"": 15}",ok,0.0,tidak ada sinyal sosial,False,Metrik pasar dalam batas wajar untuk meme coin.,mock,0.02253,1911633.37,22084250.0,1599978.8,-1.59
+DVee9B1Ja8pRWRLLruUAaN4Q7zHMh1x5CzdFat98iYv,WIF,SKIP,0.0,popular lemah (liq < $50k atau vol24 < $10k),{},,,,,,,,,,,
+57b6Hmc9FFPFfvG3wwBTuKmrW7enxyubxHGFztCXpump,WIF,SKIP,0.0,popular lemah (liq < $50k atau vol24 < $10k),{},,,,,,,,,,,
+8hPGZquUNCbofXSvrQQPvUx5vnQgi1vc7r3HLnCrpump,WIF,SKIP,0.0,popular lemah (liq < $50k atau vol24 < $10k),{},,,,,,,,,,,
+6sbUBNuXyVQVHsoaUGYAiL3Pyntpyjm3yHZP1YfHYMzH,wif,SKIP,0.0,popular lemah (liq < $50k atau vol24 < $10k),{},,,,,,,,,,,
+F1vDwZApmH3ipLa3ZXwW1Ten9BumdYAeXfgrY4DxEogH,WIF,SKIP,0.0,popular lemah (liq < $50k atau vol24 < $10k),{},,,,,,,,,,,
 FXY7wYo5N5BhXFsJ8izNgiScQatuUgHHbdgbvLfppump,WIF,SKIP,0.0,popular lemah (liq < $50k atau vol24 < $10k),{},,,,,,,,,,,
